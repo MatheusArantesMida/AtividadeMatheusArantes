@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #fefefe;
+    color: #000000;
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+}
+.cabecario{
+    background-color: #163854;
+    text-align: center;
+    padding: 20 0 0px;
+}
+.cabecario-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    background-color: #191432;
+}
+.cabecario-menu-imgDon{
+    width: 150px;
+}
+.menu{
+    margin: auto;
+}
+.menu a{
+    padding: 20px;
+    text-decoration: none;
+    color: #388fc4;
+    font-weight: bold;
+}
+.menu a:hover{
+    background-color: #353362;
+    color: beige;
+    border-radius: 100px;
+    transition: 350ms ease;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+.container-secoes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.subtitulo{
+    color: #000000;
+    font-size: 18px;
+}
+input[type="radio"], input[type="checkboc"]{
+    accent-color: #ffffff;
+}
+input[type="text"], input[type="password"], input[type="date"], input[type="email"]{
+    width: 100%;
+    padding: 7px;
+    border: solid 2px #000000;
+    border-radius: 10px;
+    outline: none;
+    background-color: transparent;
+}
+input::placeholder{
+    color: #000000;
+}
+.menu-suspenso{
+    cursor: pointer;
+    width: 30%;
+    height: 30px;
+    background-color: #191432;
+    border-radius: 10px;
+    outline: none;
+}
+.figure-img{
+    width: 200px;
+}
+.rodape{
+    background-color: #191432;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+.footer-link{
+    color: white;
+    text-decoration: none;
+}
+.footer-link:hover{
+    text-decoration: underline;
+}
+fieldset{
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #191432;
+}
+legend{
+    color: #000000;
+    padding: 0 5px;
+}
+textarea{
+    background-color: transparent;
+    border-radius: 5px;
+    border: 2px solid #191432;
+    outline: none;
+}
+textarea::placeholder{
+    color: #388fc4;
+    padding-left: 5px;
+    padding-top: 5px;
+}
+input::placeholder{
+    color: #388fc4;
+}
+button{
+    background-color: #388fc4;
+    color: #000000;
+    padding: 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    font-weight: bold;
+    border: 2px solid #000000;
+}
+fieldset label{
+    padding-top: 10px;
+}

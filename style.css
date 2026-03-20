@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #212121;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.651), rgba(0, 0, 0, 0.651)), url("img/dante-fundo.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 30px auto 20px auto;
+    color: white;
+}
+.titulo-box{
+    width: fit-content;
+    margin: 30px auto 20px auto;
+    background-color: rgba(33, 33, 33, 0.89);
+    padding: 16px 32px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.081);
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.342);
+}
+.titulo{
+    text-align: center;
+    margin: 0;
+    color: white;
+    font-size: 3rem;
+}
+.subtitulo{
+    text-align: center;
+    margin: 8px 0 0 0;
+    color: #d6d6d6;
+    font-size: 1.2rem;
+}
+.area-don{
+    background-color: #212121;
+    border-radius: 25px;
+    padding: 10px;
+    flex-shrink: 0;
+}
+.donMeme-esquerda{
+    width: 120px;
+    height: auto;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+.cabecalhoDiv{
+    background-color: #212121;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.cabecalho-Menu-icons{
+    background-color: #111111;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex: 1;
+}
+.cabecalho-Menu-icons img{
+    width: 60px;
+    height: auto;
+}
+.lista-ids{
+    width: 85%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: rgba(20, 20, 20, 0.851);
+    border-radius: 25px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.344);
+}
+.titulo-lista{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: white;
+}
+.card-id{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: rgba(33, 33, 33, 0.944);
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+.skill{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+.glut{
+    background-color: #6c9c20;
+}
+.pride{
+    background-color: #185188;
+}
+.gloom{
+    background-color: #0dc1eb;
+}
+.wrath{
+    background-color: #c9100f;
+}
+.sloth{
+    background-color: #f7c729;
+}
+.img-id{
+    width: 260px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    flex-shrink: 0;
+}
+.skill-id{
+    width: 130px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    flex-shrink: 0;
+    border-radius: 360px;
+}
+.info-id h3{
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: white;
+}
+.info-id p{
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #d6d6d6;
+}
+.status-id{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 18px;
+}
+.status-item{
+    width: 90px;
+    text-align: center;
+    background-color: rgba(15, 15, 15, 0.841);
+    padding: 10px 8px;
+    border-radius: 14px;
+}
+.status-item img{
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+.status-item span{
+    display: block;
+    color: #f0f0f0;
+    font-size: 0.95rem;
+    font-weight: bold;
+}
